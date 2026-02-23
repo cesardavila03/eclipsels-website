@@ -1,0 +1,221 @@
+.hero {
+  min-height: 640px;
+  display: grid;
+  align-items: center;
+  position: relative;
+  color: var(--color-white);
+  background:
+    linear-gradient(110deg, rgba(0, 0, 0, 0.9) 24%, rgba(0, 0, 0, 0.58) 60%, rgba(235, 178, 15, 0.2) 100%),
+    url('../assets/hero-logistics.jpg') center/cover no-repeat;
+}
+
+.heroInner {
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 5.4vw, 3.75rem);
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.hero h1 span {
+  color: var(--color-orange-500);
+}
+
+.hero p {
+  color: #e5e7eb;
+  max-width: 54ch;
+  font-size: 1.08rem;
+}
+
+.actions {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.stats {
+  background: var(--color-orange-500);
+  color: var(--color-white);
+}
+
+.statGrid {
+  min-height: 92px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.statGrid article {
+  text-align: center;
+}
+
+.statGrid h2 {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.statGrid p {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.serviceGrid article {
+  padding: var(--space-6);
+}
+
+.serviceGrid h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.08rem;
+}
+
+.serviceGrid p {
+  color: var(--color-slate-700);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.centerAction {
+  text-align: center;
+  margin-top: var(--space-8);
+}
+
+.trustBand {
+  background: var(--color-navy-950);
+  color: var(--color-white);
+  padding: var(--space-16) 0;
+}
+
+.lightTitle h2,
+.lightTitle p {
+  color: var(--color-white);
+}
+
+.lightTitle p.eyebrow {
+  color: var(--color-orange-500);
+}
+
+.trustGrid {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.trustGrid article {
+  text-align: center;
+}
+
+.trustIcon {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  margin-inline: auto;
+  margin-bottom: var(--space-4);
+  background: rgba(235, 178, 15, 0.14);
+  border: none;
+  color: var(--color-orange-500);
+  font-size: 0.75rem;
+  font-family: var(--font-heading);
+}
+
+.trustGrid h3 {
+  margin-bottom: 0.45rem;
+}
+
+.trustGrid p {
+  color: #d1d5db;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.testimonialGrid article {
+  padding: var(--space-5);
+}
+
+.stars {
+  color: var(--color-orange-500);
+  margin-bottom: 0.6rem;
+  display: inline-flex;
+  gap: 0.15rem;
+}
+
+.quote {
+  color: var(--color-slate-700);
+  margin-bottom: var(--space-4);
+  min-height: 5rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.role {
+  color: var(--color-slate-400);
+  font-size: 0.76rem;
+}
+
+.bottomCta {
+  background: var(--color-orange-500);
+  color: var(--color-white);
+  text-align: center;
+  padding: var(--space-12) 0;
+}
+
+.bottomCta h2 {
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+}
+
+.bottomCta p {
+  margin: var(--space-4) auto 0;
+  max-width: 60ch;
+}
+
+.bottomCta .actions {
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .serviceGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonialGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: 560px;
+  }
+
+  .statGrid,
+  .trustGrid,
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+    padding: var(--space-4) 0;
+  }
+
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statGrid article {
+    padding: 0.5rem 0;
+  }
+}

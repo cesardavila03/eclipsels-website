@@ -1,0 +1,99 @@
+.storyWrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  align-items: center;
+}
+
+.storyWrap h2 {
+  font-size: clamp(2rem, 3vw, 2.35rem);
+  margin-bottom: 1.25rem;
+}
+
+.storyWrap p {
+  color: var(--color-slate-700);
+  margin-bottom: var(--space-4);
+  font-size: 0.97rem;
+  line-height: 1.75;
+}
+
+.imageCard {
+  height: 360px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  background: url('../assets/about-warehouse.jpg') center/cover no-repeat;
+}
+
+.midBand {
+  background: var(--color-slate-200);
+  padding: var(--space-12) 0;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.twoCol article {
+  padding: var(--space-6);
+}
+
+.twoCol h3 {
+  margin: 1rem 0 0.6rem;
+  font-size: 1.45rem;
+}
+
+.twoCol p {
+  color: var(--color-slate-700);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.teamGrid article {
+  text-align: center;
+  padding: var(--space-6);
+}
+
+.teamGrid span {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto var(--space-4);
+  background: var(--color-navy-950);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+}
+
+.teamGrid h3 {
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+}
+
+.teamGrid p {
+  color: var(--color-slate-400);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 1024px) {
+  .storyWrap,
+  .teamGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .storyWrap,
+  .twoCol,
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+}

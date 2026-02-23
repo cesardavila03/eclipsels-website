@@ -1,0 +1,96 @@
+.logoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.logoGrid article {
+  min-height: 72px;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  font-family: var(--font-heading);
+  color: #4b5563;
+  font-size: 0.88rem;
+}
+
+.caseBand {
+  background: var(--color-slate-200);
+  padding: var(--space-16) 0;
+}
+
+.caseGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.caseGrid article {
+  padding: var(--space-6);
+}
+
+.caseGrid h3 {
+  margin-bottom: 0.2rem;
+}
+
+.industry {
+  color: var(--color-slate-400);
+  margin-bottom: var(--space-4);
+}
+
+.caseGrid p {
+  color: var(--color-slate-700);
+  margin-bottom: var(--space-3);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.resultLabel {
+  color: var(--color-orange-500);
+}
+
+.testGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.testGrid article {
+  padding: var(--space-5);
+}
+
+.stars {
+  color: var(--color-orange-500);
+  display: inline-flex;
+  gap: 0.15rem;
+  margin-bottom: 0.55rem;
+}
+
+.testGrid h3 {
+  margin-top: var(--space-4);
+  font-size: 0.95rem;
+}
+
+.role {
+  color: var(--color-slate-400);
+  font-size: 0.86rem;
+}
+
+.ctaWrap {
+  text-align: center;
+  margin-top: var(--space-8);
+}
+
+@media (max-width: 1024px) {
+  .logoGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .logoGrid,
+  .caseGrid,
+  .testGrid {
+    grid-template-columns: 1fr;
+  }
+}
