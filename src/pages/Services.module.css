@@ -1,0 +1,68 @@
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid article {
+  padding: var(--space-6);
+}
+
+.grid :global(.iconBadge) {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.grid h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0 0.55rem;
+}
+
+.grid p {
+  color: var(--color-slate-700);
+  margin-bottom: var(--space-4);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.grid ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--color-navy-950);
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.grid li::marker {
+  color: var(--color-orange-500);
+}
+
+.ctaBand {
+  background: var(--color-orange-500);
+  color: var(--color-white);
+  text-align: center;
+  padding: var(--space-12) 0;
+}
+
+.ctaBand h2 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.ctaBand p {
+  margin: 0.65rem auto var(--space-6);
+  max-width: 54ch;
+}
+
+@media (max-width: 1050px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
